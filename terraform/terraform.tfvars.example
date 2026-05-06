@@ -1,0 +1,7 @@
+aws_region    = "us-east-1"
+project_name  = "devops-challenge"
+instance_type = "t2.micro"
+key_name      = "your-key-pair-name"
+
+# S3 backend — pass at init time, not here:
+# terraform init -backend-config="bucket=devops-challenge-tfstate" -backend-config="region=us-east-1"
